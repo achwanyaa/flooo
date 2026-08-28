@@ -140,7 +140,7 @@ a:focus-visible,
 input:focus-visible,
 textarea:focus-visible,
 select:focus-visible {
-  outline: 3px solid rgba(47, 133, 132, 0.42);
+  outline: 3px solid rgba(56, 218, 212, 0.5);
   outline-offset: 3px;
 }
 
@@ -150,7 +150,7 @@ a {
 
 ::selection {
   color: var(--ink-950);
-  background: var(--rose-200);
+  background: rgba(255, 92, 138, 0.35);
 }
 
 @media (prefers-reduced-motion: reduce) {

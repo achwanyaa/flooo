@@ -8703,3 +8703,474 @@ button.card:active {
     animation: none;
   }
 }
+
+/* ============================================================================ */
+/* FLOOO DARK THEME OVERRIDES                                                    */
+/* Comprehensive cascade to replace every hardcoded light-mode colour value.    */
+/* ============================================================================ */
+
+/* ── Typography & base text ──────────────────────────────────────────────────── */
+body { color: var(--ink-900); }
+
+.page h1,
+.page h2,
+.overlay h1,
+.overlay h2 { color: var(--ink-900); }
+
+.page h1 { color: var(--ink-950); }
+
+p,
+.lead,
+small,
+label { color: var(--ink-800); }
+
+/* ── Global card surface ──────────────────────────────────────────────────────── */
+.card {
+  color: var(--ink-900);
+  background: var(--surface-raised);
+  border-color: var(--line-soft);
+  box-shadow: var(--shadow-card);
+}
+
+button.card:active {
+  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.5);
+}
+
+/* ── CTA button ──────────────────────────────────────────────────────────────── */
+.cta {
+  color: #fff;
+  background:
+    linear-gradient(120deg, rgba(255, 255, 255, 0.12), transparent 38%),
+    var(--rose-600);
+  border-color: rgba(255, 71, 119, 0.3);
+  box-shadow: 0 14px 28px rgba(255, 71, 119, 0.3);
+}
+
+.cta:hover { box-shadow: 0 17px 34px rgba(255, 71, 119, 0.42); }
+.cta:active { box-shadow: 0 8px 18px rgba(255, 71, 119, 0.3); }
+
+.cta.secondary {
+  color: var(--rose-400);
+  background: var(--rose-100);
+  border-color: rgba(255, 71, 119, 0.25);
+}
+
+.cta.yellow {
+  color: var(--ink-950);
+  background: var(--yellow-500);
+  border-color: rgba(253, 187, 48, 0.2);
+  box-shadow: 0 14px 28px rgba(253, 187, 48, 0.2);
+}
+
+.cta:disabled {
+  color: var(--ink-300);
+  background: var(--paper-200);
+  border-color: transparent;
+  box-shadow: none;
+}
+
+/* ── Chips ────────────────────────────────────────────────────────────────────── */
+.chip {
+  color: var(--ink-800);
+  background: var(--surface-raised);
+  border-color: var(--line-medium);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.chip[aria-pressed='true'] {
+  color: var(--rose-400);
+  background: var(--rose-100);
+  border-color: rgba(255, 92, 138, 0.4);
+}
+
+.chip.teal[aria-pressed='true'] {
+  color: var(--teal-300);
+  background: var(--teal-100);
+  border-color: rgba(56, 218, 212, 0.4);
+}
+
+/* ── Sheet / modal ──────────────────────────────────────────────────────────────*/
+.sheet-backdrop { background: rgba(0, 0, 0, 0.65); }
+
+.sheet {
+  background:
+    radial-gradient(circle at 90% 0, rgba(255, 92, 138, 0.1), transparent 30%),
+    var(--paper-150);
+  border-color: var(--line-soft);
+}
+
+.sheet-grip { background: var(--paper-300); }
+.sheet-title { color: var(--ink-950); }
+
+.sheet-close {
+  color: var(--ink-650);
+  background: var(--surface-raised);
+  border-color: var(--line-soft);
+}
+
+/* ── Icon buttons ─────────────────────────────────────────────────────────────── */
+.icon-button {
+  color: var(--ink-800);
+  background: var(--surface-raised);
+  border-color: var(--line-soft);
+}
+
+/* ── Date panel (week strip) ─────────────────────────────────────────────────── */
+.date-panel {
+  background: var(--surface-raised);
+  border-color: var(--line-soft);
+  box-shadow: var(--shadow-card);
+}
+
+.date-cell { color: var(--ink-800); }
+.date-cell .dow { color: var(--ink-500); }
+
+.date-cell.sel .num {
+  color: #fff;
+  background: var(--rose-600);
+  box-shadow: 0 7px 15px rgba(255, 71, 119, 0.3);
+}
+
+.date-cell.logged .num {
+  color: var(--rose-400);
+  background: var(--rose-100);
+}
+
+.date-cell.logged.sel .num {
+  color: #fff;
+  background: var(--rose-600);
+  box-shadow: 0 7px 15px rgba(255, 71, 119, 0.35);
+}
+
+.date-cell.fertile:not(.logged, .sel) .num {
+  color: var(--teal-300);
+  background: var(--teal-100);
+}
+
+/* ── Brand mark ─────────────────────────────────────────────────────────────── */
+.brand-mark {
+  color: var(--rose-500);
+  background: var(--rose-100);
+  border-color: rgba(255, 71, 119, 0.15);
+}
+
+/* ── Tabbar item active state ─────────────────────────────────────────────────── */
+.tabbar-item.active { color: var(--rose-500); }
+
+/* ── Cycle ring ──────────────────────────────────────────────────────────────── */
+.cycle-ring-track { stroke: rgba(255, 71, 119, 0.18); }
+
+.cycle-ring-core {
+  background:
+    radial-gradient(circle at 42% 28%, rgba(255, 255, 255, 0.05), transparent 35%),
+    var(--surface-raised);
+  border-color: var(--line-soft);
+  box-shadow:
+    inset 0 -12px 30px rgba(255, 71, 119, 0.05),
+    var(--shadow-card);
+}
+
+.cycle-ring-number { color: var(--ink-950); }
+.cycle-ring-kicker, .cycle-ring-unit { color: var(--ink-650); }
+
+.cycle-ring-day {
+  color: var(--rose-400);
+  background: var(--rose-100);
+}
+
+.cycle-ring-satellite {
+  fill: var(--paper-200);
+  stroke: var(--rose-500);
+  filter: drop-shadow(0 4px 9px rgba(255, 71, 119, 0.35));
+}
+
+.cycle-ring-petal {
+  background: var(--rose-200);
+  border-color: rgba(255, 71, 119, 0.18);
+}
+
+.cycle-ring-petal.petal-two {
+  background: var(--teal-200);
+  border-color: rgba(56, 218, 212, 0.18);
+}
+
+.cycle-ring-petal.petal-three {
+  background: var(--clay-200);
+  border-color: rgba(201, 142, 114, 0.18);
+}
+
+.cycle-stage::before {
+  background: radial-gradient(ellipse, rgba(255, 92, 138, 0.14), transparent 67%);
+}
+
+.cycle-stage-orbit { border-color: rgba(255, 255, 255, 0.07); }
+
+/* ── Estimate note pill ──────────────────────────────────────────────────────── */
+.estimate-note {
+  color: var(--ink-650);
+  background: var(--surface-raised);
+  border-color: var(--line-soft);
+}
+
+.estimate-dot {
+  background: var(--rose-500);
+  box-shadow: 0 0 0 4px var(--rose-100);
+}
+
+/* ── Phase hero cards ────────────────────────────────────────────────────────── */
+.phase-hero {
+  --phase-ink: #fff;
+  --phase-soft: rgba(255, 255, 255, 0.15);
+  background:
+    radial-gradient(circle at 22% 9%, rgba(255, 255, 255, 0.06), transparent 32%),
+    linear-gradient(155deg, #5a1f34 0%, #c24070 64%, #e54080 100%);
+  border-color: rgba(255, 71, 119, 0.2);
+  box-shadow: 0 19px 44px rgba(200, 40, 80, 0.3);
+}
+
+.phase-ovulation,
+.phase-fertile {
+  --phase-accent: var(--teal-300);
+  background:
+    radial-gradient(circle at 26% 12%, rgba(255, 255, 255, 0.05), transparent 33%),
+    linear-gradient(155deg, #0e3030 0%, #1a6060 58%, #228888 100%);
+  border-color: rgba(56, 218, 212, 0.15);
+  box-shadow: 0 19px 44px rgba(30, 120, 120, 0.3);
+}
+
+.phase-cycle,
+.phase-empty {
+  --phase-accent: var(--rose-400);
+  background:
+    radial-gradient(circle at 74% 18%, rgba(255, 255, 255, 0.06), transparent 27%),
+    linear-gradient(150deg, #3a1520, #a83050 62%, #c84070);
+}
+
+.phase-peri {
+  --phase-ink: #fff9fc;
+  --phase-accent: rgba(255, 255, 255, 0.9);
+  --phase-soft: rgba(255, 255, 255, 0.12);
+  background:
+    radial-gradient(circle at 16% 11%, rgba(242, 183, 212, 0.15), transparent 32%),
+    radial-gradient(circle at 88% 78%, rgba(215, 169, 91, 0.15), transparent 34%),
+    linear-gradient(155deg, #2d1035, #1e0a25 66%, #150720);
+}
+
+.phase-pregnancy {
+  --phase-accent: var(--coral-400);
+  background:
+    radial-gradient(circle at 50% 25%, rgba(255, 255, 255, 0.06), transparent 30%),
+    linear-gradient(155deg, #3a1e0e 0%, #7a4220 65%, #b06030 100%);
+  border-color: rgba(255, 120, 96, 0.2);
+  box-shadow: 0 19px 44px rgba(180, 90, 40, 0.3);
+}
+
+.phase-action {
+  color: var(--phase-accent);
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+.phase-arc { border-color: rgba(255, 255, 255, 0.09); }
+.phase-seed { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.18); }
+
+/* ── Log group ───────────────────────────────────────────────────────────────── */
+.log-group {
+  background:
+    radial-gradient(circle at 104% -4%, rgba(255, 92, 138, 0.08), transparent 35%),
+    var(--surface-raised);
+  border-color: var(--line-soft);
+}
+
+.log-group-dot { box-shadow: 0 0 0 5px var(--rose-100); }
+.log-group-dot.teal { box-shadow: 0 0 0 5px var(--teal-100); }
+.log-group-dot.sun { box-shadow: 0 0 0 5px var(--yellow-100); }
+.log-group-dot.violet { box-shadow: 0 0 0 5px rgba(177, 143, 214, 0.12); }
+
+/* ── Signal cards ────────────────────────────────────────────────────────────── */
+.signal-icon {
+  color: var(--ink-650);
+  background: var(--paper-200);
+}
+.signal-card p { color: var(--ink-500); }
+
+/* ── Metric cards ────────────────────────────────────────────────────────────── */
+.metric-card {
+  background: var(--rose-100);
+  border-color: rgba(255, 71, 119, 0.12);
+}
+.metric-card > span { color: var(--ink-650); }
+.metric-teal { background: var(--teal-100); border-color: rgba(56, 218, 212, 0.12); }
+
+/* ── Chart bars ──────────────────────────────────────────────────────────────── */
+.bar {
+  background: linear-gradient(180deg, var(--rose-500), var(--rose-200));
+  border-color: rgba(255, 71, 119, 0.12);
+  box-shadow: 0 5px 13px rgba(255, 71, 119, 0.15);
+}
+.bar.is-latest {
+  background: linear-gradient(180deg, var(--rose-600), var(--coral-400));
+}
+.bar > span { color: var(--ink-650); }
+
+/* ── Story tiles ─────────────────────────────────────────────────────────────── */
+.story { background: var(--rose-100); border-color: rgba(255, 71, 119, 0.12); }
+.story-teal { background: var(--teal-100); border-color: rgba(56, 218, 212, 0.1); }
+.story-sun { background: var(--yellow-100); border-color: rgba(253, 187, 48, 0.1); }
+.story-clay { background: var(--clay-100); border-color: rgba(201, 142, 114, 0.1); }
+
+.story-index { color: rgba(247, 239, 243, 0.35); }
+.story-arrow {
+  color: var(--ink-800);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.story-log {
+  color: var(--ink-900);
+  background: var(--surface-raised);
+  border-color: var(--line-medium);
+}
+
+.story-glyph {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.07);
+}
+
+.story-count,
+.collection-count {
+  color: var(--ink-500);
+  background: var(--surface-raised);
+  border-color: var(--line-soft);
+}
+
+/* ── Phase reading card ──────────────────────────────────────────────────────── */
+.phase-reading-card {
+  background:
+    radial-gradient(circle at 100% 0, rgba(255, 92, 138, 0.1), transparent 38%),
+    var(--surface-raised);
+}
+.phase-reading-card > span { color: var(--rose-400); }
+
+/* ── Late card ───────────────────────────────────────────────────────────────── */
+.late-card {
+  background: linear-gradient(135deg, var(--paper-200), var(--surface-raised));
+}
+
+/* ── Perimenopause score card ────────────────────────────────────────────────── */
+.peri-score-value {
+  color: var(--yellow-300);
+  background: var(--yellow-100);
+  border-color: rgba(253, 187, 48, 0.2);
+  box-shadow: inset 0 0 0 6px rgba(255, 255, 255, 0.05);
+}
+
+/* ── Calendar ────────────────────────────────────────────────────────────────── */
+.mini-month {
+  color: var(--ink-800);
+  background: var(--surface-raised);
+  border-color: var(--line-soft);
+  box-shadow: var(--shadow-card);
+}
+.mini-month > strong { color: var(--ink-900); }
+.mini-days i { color: var(--ink-300); }
+.mini-days i.logged { color: var(--rose-400); background: var(--rose-100); }
+
+.calendar-toolbar {
+  background: var(--surface-raised);
+  border-color: var(--line-soft);
+}
+.calendar-toolbar button { color: var(--ink-650); }
+.calendar-toolbar button.active {
+  color: var(--rose-400);
+  background: var(--rose-100);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+.calendar-edit-note {
+  color: var(--rose-400);
+  background: var(--rose-100);
+  border-color: rgba(255, 71, 119, 0.2);
+}
+
+.cal-day { color: var(--ink-800); }
+.cal-day.dim { color: var(--ink-300); }
+.cal-day.period { background: var(--rose-200); }
+.cal-day.predicted { color: var(--rose-400); border-color: var(--rose-400); }
+.cal-day.fertile { background: var(--teal-200); }
+.cal-day.ovulation { color: var(--teal-300); border-color: var(--teal-500); }
+
+/* ── Insights search ─────────────────────────────────────────────────────────── */
+.insights-search {
+  background: var(--surface-raised);
+  border-color: var(--line-soft);
+  box-shadow: var(--shadow-card);
+}
+.insights-search input { color: var(--ink-900); }
+.insights-search button { background: var(--paper-200); color: var(--ink-500); }
+
+/* ── Empty states ────────────────────────────────────────────────────────────── */
+.empty-chart {
+  color: var(--ink-650);
+  background: var(--surface-raised);
+  border-color: var(--line-medium);
+}
+.empty-chart strong { color: var(--ink-800); }
+.empty-orbit { border-color: var(--rose-300); }
+.empty-orbit::after { border-color: var(--rose-300); }
+
+/* ── Assistant feature card ─────────────────────────────────────────────────── */
+.assistant-feature {
+  background:
+    radial-gradient(circle at 73% 25%, rgba(56, 218, 212, 0.16), transparent 30%),
+    linear-gradient(145deg, #0b2828, #091e1e);
+  border-color: rgba(56, 218, 212, 0.12);
+  box-shadow: 0 18px 43px rgba(0, 0, 0, 0.45);
+}
+
+/* ── Reports / pregnancy ─────────────────────────────────────────────────────── */
+.pregnancy-hero {
+  background:
+    radial-gradient(circle at 50% 28%, rgba(255, 255, 255, 0.04), transparent 34%),
+    linear-gradient(160deg, var(--yellow-100), #3a2205);
+  border-color: rgba(253, 187, 48, 0.15);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.4);
+}
+.pregnancy-trimester {
+  color: var(--yellow-300);
+  background: rgba(253, 187, 48, 0.1);
+}
+.pregnancy-countdown {
+  color: var(--yellow-300);
+  border-color: rgba(253, 187, 48, 0.15);
+}
+
+/* ── Growth seed ─────────────────────────────────────────────────────────────── */
+.growth-seed {
+  background:
+    radial-gradient(circle at 37% 27%, rgba(255, 255, 255, 0.1), transparent 24%),
+    linear-gradient(145deg, #c07040, #803020);
+  box-shadow:
+    inset -8px -11px 16px rgba(0, 0, 0, 0.2),
+    0 14px 28px rgba(200, 100, 50, 0.25);
+}
+
+/* ── Eyebrow / kicker text ───────────────────────────────────────────────────── */
+.section-label,
+.section-overline,
+.page-kicker,
+.eyebrow { color: var(--ink-500); }
+
+.page-title-block .page-kicker { color: var(--rose-500); }
+.page-title-block p { color: var(--ink-650); }
+
+/* ── Disclaimer ──────────────────────────────────────────────────────────────── */
+.disclaimer { color: var(--ink-500); }
+
+/* ── Muted text ──────────────────────────────────────────────────────────────── */
+.muted { color: var(--ink-500); }
+
+/* ── Goal TTC teal accents ───────────────────────────────────────────────────── */
+.goal-ttc .cycle-ring-day { color: var(--teal-300); background: var(--teal-100); }
+.goal-ttc .estimate-dot { background: var(--teal-500); box-shadow: 0 0 0 4px var(--teal-100); }
+
