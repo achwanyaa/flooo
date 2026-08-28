@@ -1,0 +1,11 @@
+{
+  "buildCommand": "pnpm --filter @flooo/app build",
+  "outputDirectory": "app/dist",
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

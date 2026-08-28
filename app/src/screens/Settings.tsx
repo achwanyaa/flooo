@@ -18,6 +18,7 @@ import {
   type PermissionState,
 } from '../db/schema'
 import type { Envelope } from '../crypto/vault'
+import { SupabaseAuthCard } from '../components/SupabaseAuthCard'
 import { applyImport, collectExport, decryptImport, encryptedExport, shareOrDownload } from '../db/transfer'
 import { pushBackup, restoreBackup } from '../lib/backup'
 import { localToday } from '../lib/dates'
@@ -314,7 +315,7 @@ export function Settings() {
 
   async function exportPlain() {
     const payload = await collectExport()
-    await shareOrDownload(`lunara-backup-${localToday()}.json`, JSON.stringify(payload, null, 2))
+    await shareOrDownload(`flooo-backup-${localToday()}.json`, JSON.stringify(payload, null, 2))
     setStatus('Exported. Save it somewhere safe.')
   }
 
@@ -322,7 +323,7 @@ export function Settings() {
     const pass = prompt('Choose a passphrase to encrypt this file. You will need it to import.')
     if (!pass) return
     const env = await encryptedExport(pass)
-    await shareOrDownload(`lunara-encrypted-${localToday()}.json`, JSON.stringify(env))
+    await shareOrDownload(`flooo-encrypted-${localToday()}.json`, JSON.stringify(env))
     setStatus('Encrypted export saved.')
   }
 
@@ -381,7 +382,7 @@ export function Settings() {
     }
     setCapabilityBusy(true)
     try {
-      const result = await authenticateWithBiometrics('Confirm biometric unlock for Lunara')
+      const result = await authenticateWithBiometrics('Confirm biometric unlock for Flooo')
       if (!result.authenticated) {
         setStatus('Biometric confirmation was cancelled.')
         return
@@ -515,7 +516,7 @@ export function Settings() {
   }
 
   async function enableBackup() {
-    const endpoint = prompt('Backup relay URL (your deployed Lunara backup Worker):', s!.endpoint)
+    const endpoint = prompt('Backup relay URL (your deployed Flooo backup Worker):', s!.endpoint)
     if (!endpoint) return
     let code = s!.recoveryCode
     if (!code) {
@@ -647,7 +648,7 @@ export function Settings() {
   }
 
   async function wipe() {
-    if (!confirm('Delete ALL Lunara data on this device? This cannot be undone.')) return
+    if (!confirm('Delete ALL Flooo data on this device? This cannot be undone.')) return
     await clearSecureSecrets()
     await db.delete()
     location.reload()
@@ -661,6 +662,8 @@ export function Settings() {
           {status}
         </div>
       )}
+
+      <SupabaseAuthCard />
 
       <Section title="Goal">
         {(Object.keys(GOAL_LABELS) as Goal[]).map((g) => (
@@ -834,7 +837,7 @@ export function Settings() {
             </span>
           </div>
           <p className="muted" style={{ padding: '8px 0' }}>
-            Health imports are read-only, permission-scoped, and copied into your local Lunara
+            Health imports are read-only, permission-scoped, and copied into your local Flooo
             timeline. Manual entries are never silently replaced, and nothing is uploaded by this
             step.
           </p>
@@ -1047,7 +1050,7 @@ export function Settings() {
 
       <Section title="AI assistant">
         <button className="setting-row" onClick={() => setAssistantOpen(true)}>
-          <span>Open Lunara AI</span>
+          <span>Open Flooo AI</span>
           <span className="muted">
             {s.provider === 'anthropic'
               ? hasAnthropicKey
@@ -1074,8 +1077,8 @@ export function Settings() {
       </Section>
 
       <p className="muted" style={{ textAlign: 'center', marginTop: 8, lineHeight: 1.5 }}>
-        Lunara is open source (AGPL-3.0) and not affiliated with Flo Health Inc. Not a medical
-        device. Removing the app deletes its local history — keep an encrypted backup.
+        Flooo is open source (AGPL-3.0). Not a medical
+        device. Keep an encrypted backup or connect Supabase cloud sync to preserve your records.
       </p>
     </div>
   )

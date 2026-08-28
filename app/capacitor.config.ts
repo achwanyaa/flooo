@@ -1,8 +1,8 @@
 import type { CapacitorConfig } from '@capacitor/cli'
 
 const config: CapacitorConfig = {
-  appId: 'app.lunara.mobile',
-  appName: 'Lunara',
+  appId: 'com.flooo.app',
+  appName: 'Flooo',
   webDir: 'dist',
   backgroundColor: '#fff8fa',
   ios: {
@@ -31,7 +31,7 @@ const config: CapacitorConfig = {
       overlaysWebView: true,
     },
     LocalNotifications: {
-      smallIcon: 'ic_stat_lunara',
+      smallIcon: 'ic_stat_flooo',
       iconColor: '#f35f7f',
     },
   },

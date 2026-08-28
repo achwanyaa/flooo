@@ -9,6 +9,8 @@ import { LogSheet } from './components/LogSheet'
 import { PinLock } from './components/PinLock'
 import { TabBar } from './components/TabBar'
 import { ensureHealthProfile, getHealthProfile, getSetting, SK } from './db/schema'
+import { getSupabaseClient } from './lib/supabase'
+import { performFullSync } from './lib/supabaseSync'
 import { resolvePregnancyDating } from './engine/pregnancyDating'
 import { ArticleScreen } from './screens/ArticleScreen'
 import { Graphs } from './screens/Graphs'
@@ -59,8 +61,18 @@ export default function App() {
     // Persist legacy/fresh-install profile state outside Dexie's read-only
     // liveQuery context. getHealthProfile remains safe to call reactively.
     void ensureHealthProfile().catch((error: unknown) => {
-      console.error('[Lunara startup] Could not persist the health profile migration.', error)
+      console.error('[Flooo startup] Could not persist the health profile migration.', error)
     })
+
+    // Memory of last user & background cloud sync if session is active
+    const client = getSupabaseClient()
+    if (client) {
+      void client.auth.getSession().then(({ data: { session } }) => {
+        if (session?.user) {
+          void performFullSync()
+        }
+      })
+    }
   }, [])
 
   const flags = useLiveQuery(async () => {
@@ -110,7 +122,7 @@ export default function App() {
   }, [setLocked])
 
 
-  if (!ready) return <div className="page page-loading" role="status" aria-label="Loading Lunara" />
+  if (!ready) return <div className="page page-loading" role="status" aria-label="Loading Flooo" />
   if (!onboarded) return <Onboarding onDone={() => setOnboarded(true)} />
   if (locked) return <PinLock />
 
