@@ -1,68 +1,69 @@
 /*
- * Lunara's visual language: warm mineral paper, ink, coral, tidal teal, and
- * small sunlit accents. The serif/sans pairing gives intimate health data an
- * editorial tone while remaining native-feeling and highly legible.
+ * Flooo's visual language: deep obsidian velvet, crisp luminous typography,
+ * glowing rose, electric cyan-teal, and sunlit amber accents.
  */
 :root {
-  color-scheme: light;
+  color-scheme: dark;
 
-  /* Core palette */
-  --ink-950: #2b2024;
-  --ink-900: #38292f;
-  --ink-800: #4e3b42;
-  --ink-650: #6f5a62;
-  --ink-500: #8e7980;
-  --ink-300: #b9a9ad;
+  /* Core dark palette */
+  --ink-950: #ffffff;
+  --ink-900: #f7eff3;
+  --ink-800: #e5d6dc;
+  --ink-700: #d0bcc5;
+  --ink-650: #baa4af;
+  --ink-500: #937d87;
+  --ink-300: #66525c;
 
-  --paper-50: #fffdf9;
-  --paper-100: #fbf7f0;
-  --paper-150: #f7f0e8;
-  --paper-200: #f1e7dc;
-  --paper-300: #e8d8cb;
+  --paper-50: #261d28;
+  --paper-100: #120e15;
+  --paper-150: #18131c;
+  --paper-200: #201925;
+  --paper-300: #2d2334;
 
-  --rose-700: #b83e58;
-  --rose-600: #d64b68;
-  --rose-500: #ea6079;
-  --rose-400: #f17d8d;
-  --rose-300: #f6b4bd;
-  --rose-200: #f9d2d6;
-  --rose-100: #fbe8e7;
-  --coral-400: #f28b75;
+  --rose-700: #ff3366;
+  --rose-600: #ff4777;
+  --rose-500: #ff5c8a;
+  --rose-400: #ff789e;
+  --rose-300: #ffa0ba;
+  --rose-200: #4a1a27;
+  --rose-100: #33111b;
+  --coral-400: #ff7860;
 
-  --teal-700: #216f70;
-  --teal-600: #2f8584;
-  --teal-500: #45a29f;
-  --teal-300: #9bcfca;
-  --teal-200: #cae7e1;
-  --teal-100: #e5f2ee;
+  --teal-700: #1ba39f;
+  --teal-600: #26c0bc;
+  --teal-500: #38dad4;
+  --teal-300: #78e8e3;
+  --teal-200: #133836;
+  --teal-100: #0b2625;
 
-  --yellow-600: #d49a2d;
-  --yellow-500: #edb846;
-  --yellow-300: #f7d88e;
-  --yellow-200: #fbe8b8;
-  --yellow-100: #fff3d6;
+  --yellow-600: #e09f20;
+  --yellow-500: #fdbb30;
+  --yellow-300: #fedb76;
+  --yellow-200: #3b2c0b;
+  --yellow-100: #261b04;
 
-  --clay-500: #b78368;
-  --clay-200: #ead1c3;
-  --clay-100: #f3e3d9;
-  --purple-500: #856f9d;
-  --red-500: #c94747;
+  --clay-500: #c98e72;
+  --clay-200: #3d251a;
+  --clay-100: #2b180f;
+  --purple-500: #b18fd6;
+  --red-500: #ef5350;
 
   /* Compatibility aliases used by existing views */
   --plum-900: var(--ink-900);
   --plum-500: var(--ink-500);
-  --orange-500: #d88938;
+  --orange-500: #f59e0b;
   --bg: var(--paper-100);
-  --card: rgba(255, 253, 249, 0.92);
+  --card: rgba(28, 21, 31, 0.94);
 
   /* Surfaces and lines */
-  --surface-raised: rgba(255, 254, 251, 0.94);
-  --surface-glass: rgba(255, 253, 249, 0.78);
-  --line-soft: rgba(82, 57, 65, 0.09);
-  --line-medium: rgba(82, 57, 65, 0.16);
-  --shadow-card: 0 12px 36px rgba(75, 45, 50, 0.07);
-  --shadow-float: 0 22px 60px rgba(75, 45, 50, 0.15);
-  --shadow-rose: 0 14px 28px rgba(213, 72, 99, 0.22);
+  --surface-raised: rgba(33, 25, 37, 0.95);
+  --surface-glass: rgba(22, 16, 25, 0.84);
+  --surface-sunken: rgba(18, 14, 21, 0.75);
+  --line-soft: rgba(255, 255, 255, 0.09);
+  --line-medium: rgba(255, 255, 255, 0.17);
+  --shadow-card: 0 12px 36px rgba(0, 0, 0, 0.45);
+  --shadow-float: 0 22px 60px rgba(0, 0, 0, 0.65);
+  --shadow-rose: 0 14px 28px rgba(255, 92, 138, 0.28);
 
   /* Shape */
   --radius-xs: 8px;

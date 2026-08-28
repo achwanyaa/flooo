@@ -4,14 +4,14 @@ const config: CapacitorConfig = {
   appId: 'com.flooo.app',
   appName: 'Flooo',
   webDir: 'dist',
-  backgroundColor: '#fff8fa',
+  backgroundColor: '#120e15',
   ios: {
     contentInset: 'never',
     preferredContentMode: 'mobile',
     scrollEnabled: true,
   },
   android: {
-    backgroundColor: '#fff8fa',
+    backgroundColor: '#120e15',
     allowMixedContent: false,
   },
   plugins: {
@@ -21,13 +21,13 @@ const config: CapacitorConfig = {
     },
     SplashScreen: {
       launchAutoHide: false,
-      backgroundColor: '#fff8fa',
+      backgroundColor: '#120e15',
       showSpinner: false,
       androidScaleType: 'CENTER_CROP',
     },
     StatusBar: {
-      style: 'LIGHT',
-      backgroundColor: '#fff8fa',
+      style: 'DARK',
+      backgroundColor: '#120e15',
       overlaysWebView: true,
     },
     LocalNotifications: {

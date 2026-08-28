@@ -27,8 +27,9 @@ body {
   font-family: var(--font-sans);
   color: var(--ink-900);
   background:
-    radial-gradient(circle at 14% -5%, rgba(242, 139, 117, 0.15), transparent 31%),
-    radial-gradient(circle at 96% 18%, rgba(69, 162, 159, 0.11), transparent 30%),
+    radial-gradient(circle at 14% -5%, rgba(255, 92, 138, 0.18), transparent 35%),
+    radial-gradient(circle at 96% 18%, rgba(56, 218, 212, 0.13), transparent 32%),
+    radial-gradient(circle at 50% 100%, rgba(255, 120, 96, 0.09), transparent 45%),
     var(--paper-100);
   -webkit-user-select: none;
   user-select: none;
@@ -42,16 +43,16 @@ body::before {
   position: fixed;
   inset: 0;
   pointer-events: none;
-  opacity: 0.26;
+  opacity: 0.16;
   background-image:
     repeating-linear-gradient(
       112deg,
-      rgba(74, 47, 54, 0.018) 0,
-      rgba(74, 47, 54, 0.018) 1px,
+      rgba(255, 255, 255, 0.025) 0,
+      rgba(255, 255, 255, 0.025) 1px,
       transparent 1px,
       transparent 6px
     );
-  mix-blend-mode: multiply;
+  mix-blend-mode: screen;
 }
 
 #root {

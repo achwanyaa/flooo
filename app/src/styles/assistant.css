@@ -27,9 +27,9 @@
   grid-template-columns: 42px minmax(0, 1fr) 42px;
   align-items: center;
   gap: 10px;
-  background: rgba(251, 247, 240, 0.91);
+  background: var(--surface-glass);
   border-bottom: 1px solid var(--line-soft);
-  box-shadow: 0 8px 26px rgba(75, 45, 50, 0.035);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.35);
   backdrop-filter: blur(18px) saturate(1.08);
   -webkit-backdrop-filter: blur(18px) saturate(1.08);
 }
@@ -676,9 +676,9 @@
   width: 100%;
   padding: 8px 14px max(9px, calc(var(--safe-bottom) + 7px));
   flex: 0 0 auto;
-  background: rgba(251, 247, 240, 0.94);
+  background: var(--surface-glass);
   border-top: 1px solid var(--line-soft);
-  box-shadow: 0 -11px 28px rgba(75, 45, 50, 0.045);
+  box-shadow: 0 -11px 28px rgba(0, 0, 0, 0.35);
   backdrop-filter: blur(20px) saturate(1.07);
   -webkit-backdrop-filter: blur(20px) saturate(1.07);
 }

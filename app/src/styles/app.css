@@ -2730,9 +2730,9 @@ button.card:active {
   z-index: 20;
   flex: 0 0 auto;
   padding: 7px 14px calc(var(--safe-bottom) + 7px);
-  background: rgba(251, 247, 240, 0.86);
-  border-top: 1px solid rgba(82, 57, 65, 0.07);
-  box-shadow: 0 -12px 35px rgba(75, 45, 50, 0.045);
+  background: var(--surface-glass);
+  border-top: 1px solid var(--line-soft);
+  box-shadow: 0 -12px 35px rgba(0, 0, 0, 0.35);
   backdrop-filter: blur(20px) saturate(1.2);
 }
 
@@ -3855,7 +3855,7 @@ button.card:active {
   grid-template-columns: 1fr 46px;
   align-items: end;
   gap: 8px;
-  background: rgba(251, 247, 240, 0.9);
+  background: var(--surface-glass);
   border-top: 1px solid var(--line-soft);
   backdrop-filter: blur(18px);
 }
@@ -6935,9 +6935,9 @@ button.card:active {
   position: relative;
   z-index: 20;
   padding: max(8px, var(--safe-top)) 20px 10px;
-  background: rgba(251, 247, 240, 0.92);
+  background: var(--surface-glass);
   border-bottom: 1px solid var(--line-soft);
-  box-shadow: 0 7px 24px rgba(75, 45, 50, 0.035);
+  box-shadow: 0 7px 24px rgba(0, 0, 0, 0.3);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
 }
@@ -7077,9 +7077,9 @@ button.card:active {
   position: relative;
   z-index: 30;
   padding: 10px 20px max(10px, var(--safe-bottom));
-  background: rgba(251, 247, 240, 0.94);
+  background: var(--surface-glass);
   border-top: 1px solid var(--line-soft);
-  box-shadow: 0 -12px 28px rgba(75, 45, 50, 0.055);
+  box-shadow: 0 -12px 28px rgba(0, 0, 0, 0.35);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
 }
