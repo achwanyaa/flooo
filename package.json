@@ -5,7 +5,7 @@
   "license": "AGPL-3.0-only",
   "scripts": {
     "dev": "pnpm --filter @flooo/app dev",
-    "build": "pnpm --filter @flooo/app build",
+    "build": "pnpm --filter @flooo/app build && node -e \"require('fs').cpSync('app/dist', 'dist', { recursive: true })\"",
     "test": "pnpm --filter @flooo/app test",
     "preview": "pnpm --filter @flooo/app preview"
   }

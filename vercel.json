@@ -1,7 +1,7 @@
 {
-  "buildCommand": "pnpm --filter @flooo/app build",
-  "outputDirectory": "app/dist",
-  "framework": "vite",
+  "buildCommand": "pnpm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
   "rewrites": [
     {
       "source": "/(.*)",
